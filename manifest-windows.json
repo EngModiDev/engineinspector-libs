@@ -1,0 +1,25 @@
+{
+    "manifest_version": "1.0.0",
+    "project": "engineinspector",
+    "component": "libclang-core",
+    "deployment": {
+        "environment": "production",
+        "host_os": "windows",
+        "architecture": "x86_64",
+        "shell_context": "PowerShell"
+    },
+    "binary_properties": {
+        "filename": "libclang.dll",
+        "local_absolute_path": "D:\\engineinspector-libs\\libclang.dll",
+        "file_type": "Dynamic Link Library (DLL)"
+    },
+    "security_verification": {
+        "hash_algorithm": "SHA-256",
+        "checksum": "D72460E1E5193590838A30D80DC69DE3A4982AE0D3037E294E4FB0E1123E1E60",
+        "oracle_validation": "Sovereign Rust Oracle Verified"
+    },
+    "metadata": {
+        "created_at": "2026-07-06T21:10:00Z",
+        "status": "ready_for_linking"
+    }
+}
